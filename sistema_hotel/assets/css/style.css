@@ -1,0 +1,21 @@
+/* Colores corporativos para tu sistema de hotel */
+
+:root {
+    --primary-color: #2c3e50;
+    /* Azul oscuro elegante */
+    --accent-color: #e67e22;
+    /* Naranja para botones de acción */
+}
+
+body {
+    background-color: #f4f7f6;
+}
+
+.navbar {
+    background-color: var(--primary-color) !important;
+}
+
+.btn-primary {
+    background-color: var(--accent-color) !important;
+    border: none;
+}
